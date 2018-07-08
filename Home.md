@@ -6,7 +6,7 @@ This app is listed in Windows Store
 
 # What's New
 
-##Version 1.2.260.0
+## Version 1.2.260.0
 
 1. [NEW] "Open" dialog now accepts http/https url, e.g. http://www.microsoft.com
 2. [NEW] Add a private dot-notepad:// protocol
@@ -17,13 +17,13 @@ This app is listed in Windows Store
 
 4. [NEW] Added Feedback link in "About"
 
-##Version 1.1.200.0
+## Version 1.1.200.0
 
 1. [NEW] Lower required Windows 10 version, Version 1703(Build 15063) Supported
 2. [FIX] Crash using keyboard shortcut (CTRL+C) while editing multiple documents
 3. [FIX] Sychronize text selection color after system accent color changes
 
-##Version 1.1.100.0
+## Version 1.1.100.0
 
 1. [NEW] MUI 5 languages supported
   + English (en)
