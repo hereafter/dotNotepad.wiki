@@ -10,6 +10,9 @@ This app is listed in Windows Store
 
 1. [NEW] Runs on Windows 10 version, Version 1703(Build 15063)
 2. [NEW] Jumplist "New window" opens a new document window
+
+![new window](https://github.com/hereafter/dotNotepad/blob/master/new%20task.png)
+
 3. [NEW] Shift+Ctrl+N open a new document window
 4. [FIX] Goto line "1" complaining number is too big
 5. [NEW] Runs on Windows 10 Mobile (10.0.15254.0)
