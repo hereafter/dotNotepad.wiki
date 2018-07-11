@@ -4,6 +4,8 @@ This app is listed in Windows Store
 
 [.Notepad](https://www.microsoft.com/store/productId/9N0SL14W97L7)
 
+![overview](https://github.com/hereafter/dotNotepad/blob/master/1.png)
+
 # What's New
 
 ## Version 1.3.300.0
