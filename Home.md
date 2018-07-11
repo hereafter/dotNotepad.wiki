@@ -20,14 +20,22 @@ This app is listed in Windows Store
 5. [NEW] Runs on Windows 10 Mobile (10.0.15254.0)
 
 
-## Version 1.2.260.0
+## Version 1.2.266.0
 
 1. [NEW] "Open" dialog now accepts http/https url, e.g. http://www.microsoft.com
+
+![](https://github.com/hereafter/dotNotepad/blob/master/10.png)
+
 2. [NEW] Add a private dot-notepad:// protocol
 3. [NEW] Share support based on dot-notepad protocol
        + Open multiple files with any file type Shared from Windows Explorer
+![](https://github.com/hereafter/dotNotepad/blob/master/10.png)
+
 	   + View text Shared from any other application
+
 	   + View source Shared from Edge browser
+
+![](https://github.com/hereafter/dotNotepad/blob/master/12.png)
 
 4. [NEW] Added Feedback link in "About"
 ![feedback](https://github.com/hereafter/dotNotepad/blob/master/about.png)
