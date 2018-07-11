@@ -24,7 +24,7 @@ This app is listed in Windows Store
 
 1. [NEW] "Open" dialog now accepts http/https url, e.g. http://www.microsoft.com
 
-![](https://github.com/hereafter/dotNotepad/blob/master/10.png)
+![](https://github.com/hereafter/dotNotepad/blob/master/11.png)
 
 2. [NEW] Add a private dot-notepad:// protocol
 3. [NEW] Share support based on dot-notepad protocol
