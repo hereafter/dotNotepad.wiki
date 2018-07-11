@@ -6,6 +6,15 @@ This app is listed in Windows Store
 
 # What's New
 
+## Version 1.3.300.0
+
+1. [NEW] Runs on Windows 10 version, Version 1703(Build 15063)
+2. [NEW] Jumplist "New window" opens a new document window
+3. [NEW] Shift+Ctrl+N open a new document window
+4. [FIX] Goto line "1" complaining number is too big
+5. [NEW] Runs on Windows 10 Mobile (10.0.15254.0)
+
+
 ## Version 1.2.260.0
 
 1. [NEW] "Open" dialog now accepts http/https url, e.g. http://www.microsoft.com
