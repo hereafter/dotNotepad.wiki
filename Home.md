@@ -28,6 +28,8 @@ This app is listed in Windows Store
 	   + View source Shared from Edge browser
 
 4. [NEW] Added Feedback link in "About"
+![feedback](https://github.com/hereafter/dotNotepad/blob/master/about.png)
+
 
 ## Version 1.1.200.0
 
