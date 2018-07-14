@@ -1,4 +1,4 @@
-Welcome to the dotNotepad wiki!
+Welcome to the .Notepad wiki!
 
 This app is listed in Windows Store
 
