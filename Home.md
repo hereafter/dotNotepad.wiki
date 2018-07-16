@@ -8,6 +8,16 @@ This app is listed in Windows Store
 
 # What's New
 
+## Version 1.4.320.0
+
+1. [NEW] ".Notepad" Execution Alias for Windows 1709 and above.
+2. [NEW] Open/Create document with command line
+       e.g.: ".Notepad auto.js" create auto.js in current directory.
+3. [NEW] Auto insert date time if a document start with ".LOG"
+https://support.microsoft.com/en-us/help/260563/how-to-use-notepad-to-create-a-log-file
+
+
+
 ## Version 1.3.300.0
 
 1. [NEW] Runs on Windows 10 version, Version 1703(Build 15063)
