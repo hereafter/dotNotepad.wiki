@@ -8,6 +8,20 @@ This app is listed in Windows Store
 
 # What's New
 
+## Version 1.5.362.0
+
+1. [FIX] zoom with mouse wheel while press CTRL is buggy.
+2. [FIX] text zooming is wrongly handled.
+
+## Version 1.5.360.0
+To catch up with Windows Notepad introduced with Windows 10, Version 1809
+
+1. [NEW] Search with Bing...
+2. [NEW] Zoom functions
+3. [NEW] Unix Line Feed support
+4. [NEW] Word wrap does NOT hide status bar any more.
+5. [FIX] Context menu missing
+
 ## Version 1.4.320.0
 
 1. [NEW] ".Notepad" Execution Alias for Windows 1709 and above.
